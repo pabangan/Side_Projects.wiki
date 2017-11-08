@@ -1,2 +1,1 @@
-Welcome to the Side_Projects wiki!
-Hello
+# Welcome to the Side_Projects Wiki!
