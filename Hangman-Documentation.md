@@ -1,4 +1,4 @@
-# S21_HangmanGUI_Hard
+# Hangman Game
 [Homepage](https://github.com/pabangan/Side_Projects/wiki)
 
 ## Problem Statement
