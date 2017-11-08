@@ -1,5 +1,5 @@
 # Welcome to the Side_Projects Wiki
 
 Here you can find documentation of the the projects I have done.
-* [Hangman]()
+* [Hangman](https://github.com/pabangan/Side_Projects/wiki/Hangman-Documentation)
 * [Game of Life]()
