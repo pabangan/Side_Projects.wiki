@@ -1,4 +1,4 @@
-# Hangman Game
+# Documentation
 [Homepage](https://github.com/pabangan/Side_Projects/wiki)
 
 ## Problem Statement
