@@ -1,6 +1,6 @@
 # Welcome to the Side_Projects Wiki
 
-Here you can find documentation of the the projects I have done.
+Here you can find documentation of the projects I have done.
 * [Game_of_Life](https://github.com/pabangan/Side_Projects/wiki/Game_of_Life)
 * [Hangman](https://github.com/pabangan/Side_Projects/wiki/Hangman)
 * [Tic-tac-toe](https://github.com/pabangan/Side_Projects/tree/master/TicTacToe)
