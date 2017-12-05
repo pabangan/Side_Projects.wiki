@@ -11,7 +11,7 @@ When a new Money object is created, you must specify in the parameter what the m
 The Money class divides up the value that was inputted into separate integers. The reason is because the word equivalent depends on the value of a particular digit. Within the Money class, contains the two major methods that were made public. The class also contains two other crucial private methods, and several other get and set methods. The two important private methods take in the value of a particular digit and returns a string that will be used to describe that digit. The two methods do similar things except that they return different strings for the same integer value. Which method to use depends on which digit the user is working with.
 
 ## UML Diagram
-![UML]()
+![UML](https://raw.githubusercontent.com/pabangan/Side_Projects/master/CheckWriter/doc/diagram.png)
 
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/CheckWriter/src)
