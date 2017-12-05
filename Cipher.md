@@ -15,6 +15,9 @@ This program consists of one main class, EncryptionTest. The package contains a 
 Similarly the pre-determined secret message: "MEET ME AT THREE!" message is store in a object of class Message. Then the doDecryption method is called.
 The doEncryption, and doDecryption methods are called once then the programs exits.
 
+## UML Diagram
+![UML]()
+
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/Cipher/src)
 
