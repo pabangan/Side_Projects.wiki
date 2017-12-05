@@ -15,5 +15,8 @@ The program also consists of a SingleCell class that contains variables pertaini
 ## Developer Documentation
 This program consists of one main class, GameofLifeDriver. The package has three additional classes called: SingleCell, CellGrid, and RulesOfLife. The SingleCell class contains the components that only apply an individual cell; color, alive or dead, and its position in the CellGrid. The CellGrid class is a JFrame that stores a two-dimensional array of SingleCells. The CellGrid is a GUI that makes the array visible, and repaints every generation. CellGrid contains three methods. The method neighborsAlive returns the number of neighbors around a particular cell that is alive. The deadGrid method checks to see if the all the SingleCell objects in the grid are dead. The last method is a GosperGlider/Pulsar the creates an initial setup for the array.
 
+## UML Diagram
+![UML]()
+
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/GameOfLife)
