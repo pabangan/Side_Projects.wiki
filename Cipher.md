@@ -16,7 +16,7 @@ Similarly the pre-determined secret message: "MEET ME AT THREE!" message is stor
 The doEncryption, and doDecryption methods are called once then the programs exits.
 
 ## UML Diagram
-![UML]()
+![UML](https://raw.githubusercontent.com/pabangan/Side_Projects/master/Cipher/doc/diagram.png)
 
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/Cipher/src)
