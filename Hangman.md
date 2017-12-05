@@ -11,7 +11,7 @@ When a new ImagePanel object is created, a window will become visible that shows
 This program consists of one main class, S21_HangmanGUI_Hard. The class default constructor contains a JPanel consisting of six JPanels, two JTextAreas, one JTextfield, and one JButton. The action handler controls what happens each time the guesser enters a value: the method of checking the letter and the information sent to the screen will be modified. The constructor creates a new Hangman_Game object, that contains a paintComponent of the hangman graphics. The class also contains methods to adjust values if the guess was incorrect or correct. 
 
 ## UML Diagram
-![UML]()
+![UML](https://raw.githubusercontent.com/pabangan/Side_Projects/master/Hangman/doc/diagram.png)
 
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/Hangman)
