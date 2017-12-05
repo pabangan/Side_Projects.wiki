@@ -10,6 +10,9 @@ The driver class creates a new Maze object. The class then calls the mazeTravers
 ## Developer Documentation
 There are two main public methods. The mazeTraversal method calls itself recursive when it moves to a particular direction. If the particular location has hit a dead end, it calls the backtrack method which moves in the previous location and marks the location as a dead end by marking it with a O. It will continually to do that until it hits possible location that it has not gone before. In the maze class there contain some extra methods that check to see what the value of the space around the particular location is. There is an additional class that's the SingleCell class. This is a class that stores values that pertain to that particular location. Such that each location knows its particular location, and what value that it's containing.
 
+## UML Diagram
+![UML]()
+
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/MazeTraversal/src)
 
