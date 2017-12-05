@@ -2,17 +2,18 @@
 [Homepage](https://github.com/pabangan/Side_Projects/wiki)
 
 ## Problem Statement
-Using swing, create a graphical display that represents the cellular automation called Game of life. Simulate and demonstrate the display by building Gosper's Glider Gun. Your display should show each successive generation at a speed that can be easily viewed. The simulation requires no input by the user, and is dependent upon the initial state. The universe of the Game of Life is an infinite two-dimensional orthogonal grid of square cells, each of which is in one of two possible states, alive or dead. Every cell interacts with its eight neighbors, which are the cells that are directly horizontally, vertically, or diagonally adjacent. At each step in time, the following transitions occur:
-1. Any live cell with fewer than two live neighbors dies, as if by loneliness.
-1. Any live cell with more than three live neighbors dies, as if by overcrowding.
-1. Any live cell with two or three live neighbors lives, unchanged, to the next generation.
-1. Any dead cell with exactly three live neighbors comes to life.
+Write a program that takes a message as input and encrypts it. The message is converted to capital letters and stored in a static array variable. It is encrypted by individually moving each letter in the message by a random number of letters in the alphabet. The numbers used to move up those numbers are stored in an array called "n". The program will then print to screen the new ciphered message. 
+The second part of the program will be the deciphering the encryption. So given the n values, now designated as key values for decryption, the program should be able to decipher the message. In this case the message to be deciphered is "MEET ME AT THREE!".
 
 ## User Documentation
-When a new RulesOfLife object is created and when runGame is called, a graphical user interface will become visible and will continually change. The initial pattern constitutes the 'seed' of the system. The first generation is created by applying the above rules simultaneously to every cell in the seed — births and deaths happen simultaneously, and the discrete moment at which this happens is sometimes called a tick. (In other words, each generation is a pure function of the one before.) The rules continue to be applied repeatedly to create further generations. The runGame method contains a loop that continues until the whole grid is filled with all dead cells.
+The user will be prompted to input a message that they want to be encrypted. The doEncryption() method will then be called, that encapsulates other methods. The createkey method is called, and that generates an array (n) of random integers. The encryptMessage method is then called, that moves each letter in the message by the values in the n array. The new letters are stored in the cipher variable. The member instance variables are then printed to the screen.
+
+The second part of the program calls the doDecryption method, that also encapsulates other methods. It calls the createkey, and encryptMessage again just to create the enryption. The decryptMessage method takes those n values, now called key values, and uses them to move back to the original messages' letters. The member instance variables are then printed to the screen. 
 
 ## Developer Documentation
-This program consists of one main class, GameofLifeDriver. The package has three additional classes called: SingleCell, CellGrid, and RulesOfLife. The SingleCell class contains the components that only apply an individual cell; color, alive or dead, and its position in the CellGrid. The CellGrid class is a JFrame that stores a two-dimensional array of SingleCells. The CellGrid is a GUI that makes the array visible, and repaints every generation. CellGrid contains three methods. The method neighborsAlive returns the number of neighbors around a particular cell that is alive. The deadGrid method checks to see if the all the SingleCell objects in the grid are dead. The last method is a GosperGlider/Pulsar the creates an initial setup for the array.
+This program consists of one main class, S2_OneTimePad_Medium. The package contains a message class that contains all the methods going to be used. The Message has a constructor that takes in a single String as a parameter. The constructor contains four arguments, that stores the String into message, and initializes all the object array variables to the size of the message. Within main, is where the user is prompted to input a String. That String is used to initialize a new object of class message. The doEncyrption method is initiated. 
+Similarly the pre-determined secret message: "MEET ME AT THREE!" message is store in a object of class Message. Then the doDecryption method is called.
+The doEncryption, and doDecryption methods are called once then the programs exits.
 
 ## Source Code
 [Source Code](https://github.com/pabangan/Side_Projects/tree/master/Cipher/src)
